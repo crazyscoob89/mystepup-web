@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyStepUp — Coming Soon</title>
+  <meta name="description" content="MyStepUp is coming soon. Stay tuned." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #0A0A14; color: #fff; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+    .container { max-width: 520px; }
+    .badge { display: inline-block; background: rgba(99,102,241,0.15); border: 1px solid rgba(99,102,241,0.4); color: #818CF8; padding: 6px 16px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-bottom: 24px; letter-spacing: 0.5px; }
+    h1 { font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 900; margin-bottom: 16px; background: linear-gradient(135deg, #818CF8, #C4B5FD); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    p { color: #888; font-size: 1rem; line-height: 1.7; margin-bottom: 36px; }
+    form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    input[type="email"] { background: #1A1A2E; border: 1px solid #2A2A3E; color: #fff; padding: 12px 18px; border-radius: 10px; font-size: 0.9rem; width: 260px; }
+    input:focus { outline: none; border-color: #818CF8; }
+    button { background: #6366F1; color: #fff; padding: 12px 24px; border-radius: 10px; font-weight: 700; font-size: 0.9rem; border: none; cursor: pointer; transition: background 0.2s; }
+    button:hover { background: #818CF8; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">🚀 Coming Soon</div>
+    <h1>MyStepUp</h1>
+    <p>Something big is coming. Drop your email and be first to know when we launch.</p>
+    <form id="form">
+      <input type="email" placeholder="your@email.com" required />
+      <button type="submit">Notify Me</button>
+    </form>
+  </div>
+  <script>
+    document.getElementById('form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      this.querySelector('button').textContent = '✓ You\'re on the list!';
+      this.querySelector('input').disabled = true;
+      this.querySelector('button').disabled = true;
+    });
+  </script>
+</body>
+</html>
